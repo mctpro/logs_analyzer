@@ -1,10 +1,7 @@
 # Analyseur de logs Python
 
-## Description
 
 Ce projet est un script Python permettant d'analyser automatiquement un fichier de logs d'entreprise. 
-Le script recherche les lignes contenant le mot **"Erreur"**, les affiche à l'écran, compte le nombre d'erreurs détectées et génère un rapport d'analyse dans mon dossier.
-Ce projet a été réalisé dans le cadre de mon apprentissage du langage Python pendant mon BTS SIO SISR.
 
 ---
 
@@ -20,13 +17,13 @@ Ce projet a été réalisé dans le cadre de mon apprentissage du langage Python
 
 ---
 
-## Technologie utilisée
+## Technologie 
 
 - Python 3
 
 ---
 
-## Évolutions possibles
+## Évolutions prévues
 
 - Détection de plusieurs niveaux de gravité (INFO, WARNING, ERROR)
 - Analyse de plusieurs fichiers de logs
